@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ozone → DNA: Click-Through 3D Story</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js & GSAP via CDN -->
+  <script defer src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script defer src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="hud">
+    <div id="title">🌍 Ozone → DNA: A Click-Through Story</div>
+    <div id="caption"></div>
+    <div id="hint">Click anywhere to continue ▶</div>
+  </div>
+
+  <!-- Quiz overlay (hidden until stage 7) -->
+  <div id="quiz" class="hidden">
+    <div id="quiz-card">
+      <div id="quiz-title">Repair the Ozone!</div>
+      <div id="question"></div>
+      <div id="choices"></div>
+      <div id="progress"></div>
+    </div>
+  </div>
+
+  <!-- Footer helper -->
+  <div id="footer">
+    <span>Tip: this is a starter. Replace placeholders with your own models, textures, and texts.</span>
+  </div>
+</body>
+</html>
